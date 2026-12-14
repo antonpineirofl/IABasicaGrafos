@@ -66,27 +66,34 @@ public class TanksWaypointsFollow : MonoBehaviour {
     // desde o nodo actual ata o destino desexado; logo reinicia o índice para comezar
     // a seguir a ruta dende o principio.
 
-    // Ir ao helicóptero (waypoint 0)
+    // Ir ao helicóptero (waypoint 1)
     public void GotoHeli() {
         graph.AStar(currentNode, waypoints[0]);
         currentWP = 0;
     }
 
-    // Ir ás ruínas (waypoint 7)
+    // Ir ás ruínas (waypoint 8)
     public void GotoRuin() {
         graph.AStar(currentNode, waypoints[7]);
         currentWP = 0;
     }
 
-    // Ir á rocha (waypoint 1)
+    // Ir á rocha (waypoint 2)
     public void GotoRock() {
         graph.AStar(currentNode, waypoints[1]);
         currentWP = 0;
     }
 
-    // Ir á fábrica (waypoint 4)
+    // Ir á fábrica (waypoint 5)
     public void GotoFactory() {
         graph.AStar(currentNode, waypoints[4]);
+        currentWP = 0;
+    }
+
+    //Ir á  (waypoint 6)
+    public void GotoTheotherpoint()
+    {
+        graph.AStar(currentNode, waypoints[5]);
         currentWP = 0;
     }
 

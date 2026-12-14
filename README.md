@@ -14,6 +14,15 @@ Texto normal con **negriña** e *cursiva*.
 
 [Ligazón](https://exemplo.com)
 
+# IABasicaGrafos
+
+## Cambio de waypoints
+
+Entré en la escena en **unity**, abrí desde ahí el script *WPManager* y eliminé el nodo entre los waypoints 7 y 3
+
+## Creacion de destino
+
+Abrí el *TanksWaypointsFollow* en **VSCode** y cree un nuevo void llamado gototheotherpoint que me guia al waypoint 6 y creo otro boton en **unity** basado en el boton go to ruin con el texto go to Other
 
 ```csharp
 using UnityEngine;
